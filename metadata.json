@@ -1,0 +1,8 @@
+{
+  "name": "X-TEN Academic AI",
+  "description": "An intelligent academic companion by Team X-TEN, designed for university students to master assignments, simplify complex topics, and create high-impact study plans.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
